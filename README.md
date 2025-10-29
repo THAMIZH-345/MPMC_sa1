@@ -71,6 +71,5 @@ END
 ```
 <h1>OUTPUT</h1>
 <img width="1649" height="725" alt="Screenshot 2025-10-28 151831" src="https://github.com/user-attachments/assets/071f9f82-a6e6-426b-9cf5-015d65ee0a74" />
-
 <h1>RESULT</h1>
 Thus an assembly language program in 8051 to generate the Fibonacci series up to N terms and store the sequence in memory using keil was done and shown the output.
